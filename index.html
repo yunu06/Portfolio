@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Portfoli</title>
+
+  <!-- style sheet -->
+  <link rel="stylesheet" href="./style.css">
+  <!-- tailwind -->
+  <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+  <!-- font awesome cdn -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css"
+    integrity="sha512-QeR2VH+lsBE5LSAe1Q5EnTBbe7XTBubt8dG93Y7gidSgdMCr8nVqKcfKAMyN96SV8KDbZVTDXChatu5G2KQGzg=="
+    crossorigin="anonymous" referrerpolicy="no-referrer">
+  <!-- google font -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap"
+    rel="stylesheet">
+
+</head>
+
+<body>
+
+  <section class="text-white bg-[#07101f] ">
+    <!-- header section  -->
+    <header class="bg-blue-950 flex justify-between items-center px-[3%] py-[1%] group">
+      <h1 class="text-2xl font-bold text-white ">PORT<span class="text-purple-600 ">FOLI
+          <i class="fa-solid fa-power-off text-white"></i></span>.</h1>
+
+      <nav class="text-purple-200 font-medium flex gap-9 items-center max-sm:hidden ">
+        <a href="">About</a>
+        <a href="">Skills</a>
+        <a href="">Projects</a>
+        <a href="">Contact</a>
+      </nav>
+      <div class="hidden max-sm:flex">
+        <i class="fa-solid fa-bars"></i>
+      </div>
+
+
+
+    </header>
+    <!-- hero section  -->
+    <section class=" w-full px-[6%] flex max-sm:flex-col">
+      <!-- 1st child -->
+      <div
+        class="w-[70%] flex flex-col gap-3 py-25 max-xl:w-[60%] max-lg:w-[55%] max-[878px]:py-10 max-md:gap-0 max-sm:w-full max-sm:items-center max-sm:py-0 ">
+
+        <span class="dot px-3 py-1 rounded-full w-fit text-white font-semibold my-8">Hello, I'm</span>
+        <h1 class="text-6xl  font-bold max-xl:text-5xl   ">Yunus M</h1>
+        <h2 class="text-3xl font-medium my-2 max-xl:text-2xl max-[878px]:text-lg ">Frontend Dev and Full-Stack Learner
+        </h2>
+        <h5 class="text-xl max-w-[82%] font-extralight max-xl:max-w-full max-lg:text-md max-[878px]:text-sm">Final-year
+          Electronics & Communication Engineering student passionate about crafting vibrant, responsive web interfaces,
+          working with databases, and building practical backend workflows.</h5>
+        <div class="flex items-center mt-6 gap-10 max-[878px]:gap-5">
+          <span
+            class="view-but text-lg font-semibold rounded-md px-3 py-2 hover:scale-108 transition duration-300 max-[878px]:text-sm ">View
+            Projects</span>
+          <span
+            class="dot text-lg font-semibold  rounded-md px-3 py-2 hover:scale-108 transition duration-300 max-[878px]:text-sm  ">Contact
+            Me</span>
+        </div>
+      </div>
+      <!-- 2nd child -->
+      <div class="hero2 w-[30%] max-xl:w-[40%] max-lg:w-[45%] max-sm:w-full max-sm:mt-5">
+        <img class="w-full max-sm:w-[220px] h-auto mx-auto max-sm:hidden" src="./image/last..png" alt="">
+        <img class=" hidden max-sm:flex " src="./image/mobile-img.png" alt="">
+      </div>
+    </section>
+    <!-- about section-- -->
+    <section class="px-[6%] my-20 max-sm:my-5">
+      <h1 class="text-3xl font-bold">About <span
+          class="bg-gradient-to-r from-cyan-400 via-purple-400 to-pink-500 bg-clip-text text-transparent">Me</span></h1>
+
+      <div
+        class="about w-[100%] h-fit p-[30px] mt-[30px] mx-auto  text-white rounded-2xl border-[0.5px] border-gray-500  transition duration-300 ">
+        <!-- 1st paragraph  -->
+        <h2 class="text-xl max-lg:text-lg max-md:text-md max-sm:text-sm">I am a final-year <span
+            class="font-bold max-xl:font-semibold max-md:font-medium">Electronics & Communication Engineering (ECE)
+          </span>student from Chennai, actively learning full-stack web development. I enjoy turning ideas into clean,
+          responsive web pages using <span
+            class=" text-blue-300 font-bold max-xl:font-semibold max-md:font-medium">HTML,
+            CSS, JavaScript, Tailwind CSS</span>, and managing structured data with <span
+            class="text-purple-500 font-bold max-xl:font-semibold max-md:font-medium">SQL</span>.</h2>
+        <!-- 2nd paragraph  -->
+        <p class="text-xl font-extralight mt-2 max-lg:text-lg max-md:text-md max-sm:text-sm">Alongside my degree, I have
+          gained hands-on experience through a <span class="text-purple-300 font-semibold max-md:font-medium">Python
+            development internship</span> —contributing to backend API integrations, web scraping utilities, and
+          Dockerized local setups—as well as SQL analytics workflows.</p>
+      </div>
+
+    </section>
+    <!-- skill section  -->
+    <section class="skill px-[6%] my-10 ">
+
+      <h1 class="text-3xl font-bold my-5">My <span
+          class="bg-gradient-to-r from-cyan-400 via-purple-400 to-pink-500 bg-clip-text text-transparent">Skills</span>
+      </h1>
+
+      <div class="buzz flex flex-wrap gap-12 max-lg:gap-8  ">
+        <!-- 1st skill -->
+        <div class="w-[47%] px-10 py-7 mx-auto transition duration-500 max-[886px]:w-full ">
+          <div class="flex items-center gap-2">
+            <span class="px-3 py-2 bg-[#2b413a] text-[#7FFFD4] border border-x-teal-200 rounded-lg"><i
+                class="fa-solid fa-code"></i></span>
+            <p class=" font-semibold text-lg max-sm:font-medium">Frontend Web</p>
+          </div>
+          <div class="flex flex-wrap gap-4 my-2 mx-auto">
+            <button class="px-3 py-2 bg-[#2b413a] text-[#7FFFD4] border border-teal-200 rounded-lg">HTML</button>
+            <button class="px-3 py-2 bg-[#2b413a] text-[#7FFFD4] border border-teal-200 rounded-lg">CSS</button>
+            <button class="px-3 py-2 bg-[#2b413a] text-[#7FFFD4] border border-teal-200 rounded-lg">JavaScript</button>
+            <button class="px-3 py-2 bg-[#2b413a] text-[#7FFFD4] border border-teal-200 rounded-lg">Tailwind
+              CSS</button>
+            <button class="px-3 py-2 bg-[#2b413a] text-[#7FFFD4] border border-teal-200 rounded-lg">Media
+              Queries</button>
+          </div>
+        </div>
+        <!-- 2nd skill -->
+        <div class="w-[47%] px-10 py-7 transition duration-500 mx-auto max-[886px]:w-full">
+          <div class="flex items-center gap-2">
+            <span class="px-3 py-2 bg-[#272253] text-[#aca8d9] border border-[#908ac9] rounded-lg"><i
+                class="fa-solid fa-database"></i></span>
+            <p class=" font-semibold text-lg max-sm:font-medium">Database & Backend</p>
+          </div>
+          <div class="flex flex-wrap gap-4 my-2 mx-auto">
+            <button class="px-3 py-2 bg-[#272253] text-[#aca8d9] border border-[#908ac9] rounded-lg">SQL</button>
+            <button class="px-3 py-2 bg-[#272253] text-[#aca8d9] border border-[#908ac9] rounded-lg">Python</button>
+            <button class="px-3 py-2 bg-[#272253] text-[#aca8d9] border border-[#908ac9] rounded-lg">REST APIs</button>
+            <button class="px-3 py-2 bg-[#272253] text-[#aca8d9] border border-[#908ac9] rounded-lg">FastAPI</button>
+          </div>
+        </div>
+        <!-- 3rd skill -->
+        <div class="w-full px-10 py-7 transition duration-500 mx-auto ">
+          <div class="flex items-center gap-2">
+            <span class="px-3 py-2 bg-[#244f5d] text-[#9bcdd8] border border-[#a6d6e1] rounded-lg"><i
+                class="fa-solid fa-sliders"></i></span>
+            <p class=" font-semibold text-lg max-sm:font-medium">Tools & Core ECE</p>
+          </div>
+          <div class="flex flex-wrap gap-4 my-2 mx-auto">
+            <button class="px-3 py-2 bg-[#244f5d] text-[#9bcdd8] border border-[#a6d6e1] rounded-lg">Git & GitHub
+            </button>
+            <button class="px-3 py-2 bg-[#244f5d] text-[#9bcdd8] border border-[#a6d6e1] rounded-lg">Docker</button>
+            <button class="px-3 py-2 bg-[#244f5d] text-[#9bcdd8] border border-[#a6d6e1] rounded-lg">VS Code</button>
+            <button class="px-3 py-2 bg-[#244f5d] text-[#9bcdd8] border border-[#a6d6e1] rounded-lg">IOT</button>
+          </div>
+        </div>
+
+      </div>
+    </section>
+    <!-- project section--- -->
+    <section class="skill px-[6%] my-15">
+
+      <h1 class="text-3xl font-bold my-5">Featured <span
+          class="bg-gradient-to-r from-cyan-400 via-purple-400 to-pink-500 bg-clip-text text-transparent">Projects</span>
+      </h1>
+
+      <div class="buzz flex flex-wrap gap-12 max-lg:gap-8">
+        <!-- 1st project  -->
+        <div class="w-[47%] px-10 py-7 transition duration-500  mx-auto max-[886px]:w-full flex flex-col gap-3">
+          <button
+            class="px-3 py-[0.7px] w-fit bg-[#272253] text-[#aca8d9] border border-[#908ac9] rounded-full">Frontend
+            Web</button>
+          <h2 class="font-semibold text-2xl max-sm:font-medium">Responsive Web Layouts</h2>
+          <h5 class="text-lg font-extralight max-lg:text-md max-[878px]:text-sm">Collection of mobile-friendly web pages
+            and landing designs built with semantic HTML, CSS Flexbox, Tailwind CSS, media queries, and interactive
+            JavaScript.</h5>
+          <div class="flex gap-3 flex-wrap">
+            <button class="project px-3 py-1  text-[#7FFFD4] rounded-lg  ">HTML & CSS</button>
+            <button class="project px-3 py-1  text-[#aca8d9] rounded-lg  ">Tailwind</button>
+            <button class="project px-3 py-1  text-[#dc85cc] rounded-lg  ">JavaScript</button>
+          </div>
+        </div>
+        <!-- 2nd project -->
+        <div class="w-[47%] px-10 py-7 mx-auto transition duration-500 max-[886px]:w-full flex flex-col gap-3 ">
+          <button
+            class="px-3 py-[0.7px] w-fit bg-[#2b413a] text-[#7FFFD4] border border-x-teal-200 rounded-full">Internship
+            Backend</button>
+          <h2 class="font-semibold text-2xl max-sm:font-medium">AI-Powered CRM & Outreach</h2>
+          <h5 class="text-lg font-extralight max-lg:text-md max-[878px]:text-sm">Contributed backend API integrations
+            (ContactOut client) and a resilient BaseScraper module featuring rate-limit handling and automated HTML
+            snapshot capture.</h5>
+          <div class="flex gap-3">
+            <button class="project px-3 py-1  text-[#7FFFD4] rounded-lg  ">Python</button>
+            <button class="project px-3 py-1  text-[#aca8d9] rounded-lg  ">SQL</button>
+            <button class="project px-3 py-1  text-[#dc85cc] rounded-lg  ">pytest</button>
+          </div>
+        </div>
+        <!-- 3rd project -->
+        <div class="w-[47%] px-10 py-7 transition duration-500 mx-auto max-[886px]:w-full flex flex-col gap-3">
+          <button
+            class="px-3 py-[0.7px] w-fit bg-[#244f5d] text-[#9bcdd8] border border-[#a6d6e1] rounded-full">Containerization</button>
+          <h2 class="font-semibold text-2xl max-sm:font-medium">Intelliview Orchestrator</h2>
+          <h5 class="text-lg font-extralight max-lg:text-md max-[878px]:text-sm">Set up and verified local Docker
+            Compose containerization workflows to run multi-service backend components consistently across environments.
+          </h5>
+          <div class="flex gap-3">
+            <button class="project px-3 py-1  text-[#7FFFD4] rounded-lg  ">Docker</button>
+            <button class="project px-3 py-1  text-[#aca8d9] rounded-lg  ">Git</button>
+            <button class="project px-3 py-1  text-[#dc85cc] rounded-lg  ">Github</button>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- contact-section -->
+    <section class=" px-[6%]  flex flex-col gap-4 border-b-1 border-gray-50 pb-10">
+
+      <h1 class="text-3xl font-bold my-5">Get In <span
+          class="bg-gradient-to-r from-cyan-400 via-purple-400 to-pink-500 bg-clip-text text-transparent">Touch</span>
+      </h1>
+      <p class="text-lg font-extralight w-[60%] max-lg:w-[75%] max-md:w-full max-[681px]:hidden">Actively seeking
+        full-time opportunities, internships, and collaborative web development projects. Ready to hit the ground
+        running—let’s connect!</p>
+
+      <nav class="contact flex justify-between mt-5 max-[681px]:flex-col max-[681px]:gap-5 ">
+        <!-- Github -->
+        <a href="https://github.com/yunu06"
+          class="w-1/4 flex flex-col items-center justify-center mx-auto p-6 max-lg:p-3 max-md:p-[1.5px] rounded-xl transition duration-500 max-[681px]:w-[85%] ">
+          <span>
+            <i class="fa-brands fa-github"></i>
+            <span class=" font-medium text-lg text-white">GitHub</span></span>
+          <span class="text-slate-400 text-sm mt-1">View my repositories</span>
+        </a>
+        <!-- linkedin -->
+        <a href="https://www.linkedin.com/in/yunus-m-9548bb300/"
+          class="w-1/4 flex flex-col items-center justify-center mx-auto p-6 max-lg:p-3 max-md:p-2 max-md:p-[1.5px] rounded-xl transition duration-500 max-[681px]:w-[85%] ">
+          <span>
+            <i class="fa-brands fa-square-linkedin"></i>
+            <span class="font-medium text-lg text-white">LinkedIn</span></span>
+          <span class="text-slate-400 text-sm mt-1">Let's connect</span>
+        </a>
+        <!-- Email -->
+        <a href="https://mail.google.com/mail/?view=cm&to=yunus.mohamadyaseen@gmail.com&su=Portfolio Inquiry"target="_blank" rel="noopener noreferrer" class="w-1/4 flex flex-col items-center justify-center mx-auto p-6 max-lg:p-3 max-md:p-2 max-md:p-[1.5px] rounded-xl transition duration-500 max-[681px]:w-[85%] ">
+  <span class="font-medium text-lg text-white">Email</span>
+  <span class="text-slate-400 text-sm mt-1">yunus.mohamadyaseen@gmail.com</span>
+</a>
+      </nav>
+    </section>
+    <!-- footer section -->
+    <footer>
+      <h2 class="text-center text-md font-extralight py-5 mx-auto max-md:hidden">© 2026 <span class="font-medium ">Yunus
+          M.</span> Crafted with HTML, CSS, Tailwind CSS & Glassmorphism.</h2>
+      <h2 class="text-center text-md font-thin mx-auto py-2 md:flex min-md:hidden ">© 2026 Yunus M.</h2>
+    </footer>
+
+  </section>
+</body>
+
+</html>

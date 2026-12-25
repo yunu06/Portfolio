@@ -1,0 +1,96 @@
+* {
+  font-family: "Poppins", sans-serif;
+}
+
+body>section {
+  background-image: url('./image/bg-la.jpg');
+  background-position: center;
+  background-size: cover;
+  background-repeat: no-repeat;
+}
+
+.dot {
+  background: rgba(255, 255, 255, 0.03);
+  box-shadow: 0 4px 30px rgba(0, 0, 0, 0.1);
+  backdrop-filter: blur(3.2px);
+  -webkit-backdrop-filter: blur(3.2px);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+.view-but {
+  background-image: url('./image/but_bg.png');
+  background-size: cover;
+  background-position: center;
+}
+
+.about {
+  background: rgba(255, 255, 255, 0);
+  border-radius: 16px;
+  box-shadow: 0 4px 30px rgba(0, 0, 0, 0.1);
+  backdrop-filter: blur(11.2px);
+  -webkit-backdrop-filter: blur(11.2px);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+.about:hover {
+  box-shadow: 0 0 5px rgb(120, 86, 179);
+  border-color: rgb(120, 86, 179);
+  transform: translateY(-2px);
+}
+
+.buttonz {
+  background: rgba(255, 255, 255, 0);
+  border-radius: 16px;
+  box-shadow: 0 4px 30px rgba(0, 0, 0, 0.1);
+  backdrop-filter: blur(11.2px);
+  -webkit-backdrop-filter: blur(11.2px);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+.buzz>div {
+  background: rgba(255, 255, 255, 0);
+  border-radius: 16px;
+  box-shadow: 0 4px 30px rgba(0, 0, 0, 0.1);
+  backdrop-filter: blur(19.7px);
+  -webkit-backdrop-filter: blur(19.7px);
+  border: 1px solid rgba(255, 255, 255, 0.3);
+}
+
+.buzz>div:hover {
+
+  box-shadow: 0 0 5px rgb(120, 86, 179);
+  border-color: rgb(120, 86, 179);
+  transform: translateY(-5px);
+}
+
+.project {
+  background: rgba(255, 255, 255, 0);
+  border-radius: 16px;
+  box-shadow: 0 4px 30px rgba(0, 0, 0, 0.1);
+  backdrop-filter: blur(19.7px);
+  -webkit-backdrop-filter: blur(19.7px);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+.contact>a {
+  background: rgba(255, 255, 255, 0);
+  border-radius: 16px;
+  box-shadow: 0 4px 30px rgba(0, 0, 0, 0.1);
+  backdrop-filter: blur(19.7px);
+  -webkit-backdrop-filter: blur(19.7px);
+  border: 1px solid rgba(255, 255, 255, 0.3);
+}
+
+.contact>a:hover {
+  box-shadow: 0 0 5px rgb(120, 86, 179);
+  border-color: rgb(120, 86, 179);
+  transform: translateY(-5px);
+}
+
+footer {
+  background: rgba(255, 255, 255, 0);
+  box-shadow: 0 4px 30px rgba(0, 0, 0, 0.1);
+  backdrop-filter: blur(16.1px);
+  -webkit-backdrop-filter: blur(16.1px);
+  border: 1px solid rgba(255, 255, 255, 0.3);
+}
